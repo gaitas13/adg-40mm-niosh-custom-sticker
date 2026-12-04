@@ -126,7 +126,6 @@ grid.cell()[
     columns: (100%),
     rows: (70%, 30%),
     grid.cell(
-
       text(font: "Open Sans", weight: "extrabold", size: 4pt, fill: rgb("#ffffff"))[FOR YOUR FAVORITE MANTRAS]
     ),
     grid.cell(
