@@ -17,6 +17,5 @@ jobs:
           ls ${{ github.workspace }}
           sudo apt install fonts-open-sans
           sudo snap install typst
-          cd typst
-          typst main.typ
+          typst compile typst/main.typ
       - run: echo "This job's status is ${{ job.status }}."
